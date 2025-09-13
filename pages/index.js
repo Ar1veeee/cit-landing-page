@@ -41,7 +41,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-white dark:bg-neutral-900 text-neutral-900 dark:text-white transition-colors duration-300">
       <Head>
-        <title>UKM IT - Universitas Example</title>
+        <title>UKM CIT - Universitas</title>
         <meta name="description" content="Unit Kegiatan Mahasiswa Teknologi Informasi" />
         <link rel="icon" href="/logo.png" />
       </Head>
